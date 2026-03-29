@@ -1,0 +1,20 @@
+{
+  "name": "FinTrack — Control Financiero",
+  "short_name": "FinTrack",
+  "description": "Control total de tus finanzas personales. Ingresos, gastos, tarjetas de crédito, presupuestos y metas de ahorro.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a1a",
+  "theme_color": "#6C5CE7",
+  "icons": [
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "lang": "es"
+}
